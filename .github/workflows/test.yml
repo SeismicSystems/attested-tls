@@ -6,7 +6,7 @@ jobs:
   build_and_test:
     name: "CI: Build & Test"
 
-    runs-on: ubuntu-latest
+    runs-on: depot-ubuntu-24.04-4
 
     steps:
     - name: Checkout code
@@ -50,7 +50,7 @@ jobs:
   azure_verifier_portability:
     name: "CI: Azure verifier portability (macOS)"
 
-    runs-on: macos-latest
+    runs-on: depot-macos-26
 
     steps:
     - name: Checkout code
